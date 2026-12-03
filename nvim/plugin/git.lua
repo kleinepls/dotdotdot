@@ -49,7 +49,7 @@ vim.pack.add {
 
 require "diffview".setup {
   default_args = {
-    DiffviewOpen = { "--imply-local" },
+    DiffviewOpen = { "--imply-local", "--untracked-files=all" },
   },
   hooks = {
     diff_buf_read = function()
