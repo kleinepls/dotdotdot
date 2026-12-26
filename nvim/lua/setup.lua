@@ -7,9 +7,17 @@ vim.pack.add {
   { src = "https://github.com/nvim-mini/mini.surround", version = "stable" },
   { src = "https://github.com/stevearc/quicker.nvim" },
   "https://github.com/stevearc/oil.nvim",
-  "https://github.com/mrjones2014/smart-splits.nvim",
   "https://github.com/nvim-lua/plenary.nvim",
   { src = "https://github.com/theprimeagen/harpoon", version = "harpoon2" }, -- todo: remove probably
+}
+
+vim.pack.add {
+  "https://github.com/smart-splits-nvim/smart-splits.nvim",
+  "https://github.com/smart-splits-nvim/backend-tmux",
+}
+
+require "smart-splits".setup {
+  mux = { backend = "smart-splits-backend-tmux" },
 }
 
 vim.cmd.packadd "nvim.undotree"
